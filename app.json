@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "ShipmentAppc",
-    "slug": "ShipmentAppc",
+    "slug": "shipmentappc",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "81f318bc-c9eb-4073-8b42-751fb9893669"
+      }
+    },
+    "owner": "aibm"
   }
 }
